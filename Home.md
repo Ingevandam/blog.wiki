@@ -1,1 +1,14 @@
-Welcome to the blog wiki!
+Welkom op mijn blog!
+
+_Bekijk hier mijn persoonlijke toevoeging aan de opdrachten_
+
+**Dinsdag 09 februari** <br>
+1. Test voldoende <br>
+2. [Analyse voldoende](https://github.com/Ingevandam/blog/wiki/Analyse-voldoende-09-02) <br>
+3. Analyse goed <br>
+
+**Woensdag 10 februari** <br>
+1. Ontwerp voldoende <br>
+2. Ontwerp goed <br>
+3. Prototypen voldoende <br>
+4. Prototypengoed <br>
