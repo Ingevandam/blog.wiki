@@ -1,1 +1,1 @@
-g
+[Video van paradox: toepasbaarheid menselijke maat op drones #8](https://www.youtube.com/watch?v=IFb5hO5w1eM&feature=youtu.be)
