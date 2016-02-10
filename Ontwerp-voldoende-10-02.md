@@ -1,4 +1,4 @@
-20 problematische overgangen <br>
+**20 problematische overgangen** <br>
 1. van beginnen naar afsluiten<br>
 2. van zitten naar lopen<br>
 3. van chaos naar geordend<br>
@@ -21,7 +21,7 @@
 20. van moe naar uitgerust<br>
 21. van wakker zijn naar slapen<br>
 
-20 vragen aan de doelgroep<br>
+**20 vragen aan de doelgroep**<br>
 1. Hoe laat ga je naar bed?<br>
 2. Hoe laat slaap je dan?<br>
 3. Slaap je alleen?<br>
