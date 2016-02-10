@@ -9,6 +9,6 @@ _Bekijk hier mijn persoonlijke toevoeging aan de opdrachten_
 
 **Woensdag 10 februari** <br>
 1. [Ontwerp voldoende](https://github.com/Ingevandam/blog/wiki/Ontwerp-voldoende-10-februari) <br>
-2. Ontwerp goed <br>
+2. [Ontwerp goed](https://github.com/Ingevandam/blog/wiki/Ontwerp-goed-10-februari) <br>
 3. Prototypen voldoende <br>
 4. Prototypengoed <br>
